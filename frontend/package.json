@@ -1,0 +1,28 @@
+{
+  "name": "comp3123-assignment2-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "COMP3123 Assignment 2 - React frontend for the Employee Management API",
+  "author": "Amran (101563789)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.11",
+    "@mui/material": "^7.3.11",
+    "@tanstack/react-query": "^5.108.4",
+    "axios": "^1.21.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.4.0"
+  }
+}
